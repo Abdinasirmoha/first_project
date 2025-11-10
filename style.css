@@ -1,0 +1,275 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    width: 100%;
+    height: 200px;
+    background-color: green;
+    display: flex;
+    justify-content: space-between;
+
+    
+}
+.header ul{
+    display: flex;
+    gap: 30px;
+   padding-right: 450px;
+    font-size: 25px;
+    color: white;
+    list-style: none;padding-top: 40px;
+   
+
+}
+.headder1{
+    display: flex;
+    color: white;
+    padding-top: 25px;
+    padding-left: 20px;
+    gap: 15px;
+}
+.image{
+    background-image: url("https://i.pinimg.com/736x/03/d7/70/03d7704dad409f8713915bcee69314b1.jpg");
+    width: 100%;
+    height: 800px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.tex{
+     width: 300px;
+    height: 150px;
+    background-color: yellow;
+    margin-left: 20px;
+}
+
+.tex1{
+     width: 200px;
+    height: 60px;
+    background-color: yellow;
+    margin-left: 20px;
+}
+
+
+.hero{
+    justify-content: space-between;
+    display: flex;
+    padding: 40px;
+    
+}
+.middle{
+    display: flex;
+    gap: 40px;
+    margin-left: 100px;
+}
+.middle1 img{
+    width:300px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.box{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(225, 230, 230);
+    margin-top: 200px;
+}
+
+.textes{
+    color: rgb(0, 0, 0);
+   padding-top: 100px;
+   padding-left: 20px;
+}
+.m1{
+    width: 250px;
+    height: 150px;
+    background-color: green;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+.m1 h3{
+    padding-top: 40px;
+    font-size: 30px;
+    color: white;
+}
+.m1 h4{
+   
+    color: white;
+}
+.m2 img{
+    width: 250px;
+    height: 150px;
+    border-radius: 20px;
+}
+.m{
+    display: flex;
+    gap: 10px;
+}
+.m3 img{
+    padding-top: 8px;
+    width: 500px;
+    height: 200px;
+    border-radius: 20px;
+
+}
+
+.box{
+    display: flex;
+    justify-content: space-around;
+   
+}
+
+.textes{
+    margin-left: 80px;
+    
+}
+
+.textes h1{
+    font-size: 30px;
+}
+.textes p{
+    color: rgb(31, 31, 30);
+    font-size: 12px;
+}
+.Allimage{
+    margin-top: 90px;
+    margin-right: 150px;
+}
+
+
+.t1 h2{
+    font-size: 18px;
+    
+}
+.t1 p{
+    font-size: 12px;
+    color: rgba(25, 24, 24, 0.53);
+    padding-left: 25px;
+    
+}
+
+.t1 i{
+    color: rgb(0, 0, 0);
+    
+}
+
+.textes button{
+    width: 150px;
+    height: 45px;
+    background-color: white;
+    border: 2px solid black;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.control{
+    width: 100%;
+    height: 700px;
+    background-color: rgb(226, 233, 226);
+}
+.hedone{
+    justify-content: space-between;
+    display: flex;
+    padding: 50px;
+}
+.hedone h3{
+    padding-right: 100px;
+    font-size: 25px;
+        padding-left: 60px;
+
+}
+.hedone h2{
+    font-size: 30px;
+}
+
+
+.sawir img{
+    width: 450px;
+    height: 450px;
+    border-radius: 6px;
+}
+
+.typeone{
+    width: 280px;
+    height: 200px;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(203, 204, 205, 0.6);
+    border-radius: 6px;
+
+}
+.star{
+    display: flex;
+    margin-left: 20px;
+   padding-top: 10px;
+}
+
+.typeone p{
+    font-size: 12px;
+    padding-left: 12px;
+}
+.Sm img{
+    width: 50px;
+    height: 50px;
+    border-radius:50%;
+    padding-top: 15px;
+    margin-left: 30px;
+}
+.Sm{
+    display: flex;
+    gap: 10px;
+}
+.Sm h5{
+    padding-top: 40px;
+}
+.sare{
+    display: flex;
+    gap: 20px;
+}
+
+.together{
+    display: flex;
+    gap: 150px;
+    margin-left: 150px;
+    margin-top: 30px;
+}
+
+.footer{
+    width: 100%;
+    height: 350px;
+    background-color: green;
+}
+
+.Allfooter{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 30px;
+    color: white;
+}
+.managediv{
+    display: flex;
+    gap: 100px;
+    padding-top: 20px;
+}
+.hos{
+    color: white;
+    margin-left: 80px;
+}
+.foot2{
+    display: flex;
+    gap: 20px;
+}
+.footerhos{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    color:white ;
+
+}
+.foot1{
+    padding-left: 60px;
+}
+.foot2{
+    padding-right: 60px;
+}
